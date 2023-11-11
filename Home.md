@@ -10,6 +10,7 @@
     <td>
       <a href="https://bun.sh/">https://bun.sh/</a><br>
       <a href="https://github.com/fastify/fastify">https://github.com/fastify/fastify</a><br>
+      <a href="https://github.com/unjs/h3">https://github.com/unjs/h3</a><br>
     </td>
   </tr>
   <tr>
@@ -78,6 +79,9 @@
       <a href="https://github.com/mapbox/pbf">https://github.com/mapbox/pbf</a><br>
       <a href="https://github.com/mourner/projects">https://github.com/mourner/projects</a><br>
       <a href="https://github.com/photopea/UNN.js">https://github.com/photopea/UNN.js</a><br>
+      <a href="https://github.com/gumm/inpostfix">https://github.com/gumm/inpostfix</a><br>
+      <a href="https://github.com/gumm/dag-solve">https://github.com/gumm/dag-solve</a><br>
+      <a href="https://jsonlogic.com/">https://jsonlogic.com/</a><br>
     </td>
   </tr>
 </table>

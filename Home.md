@@ -82,6 +82,7 @@
       <a href="https://github.com/gumm/inpostfix">https://github.com/gumm/inpostfix</a><br>
       <a href="https://github.com/gumm/dag-solve">https://github.com/gumm/dag-solve</a><br>
       <a href="https://jsonlogic.com/">https://jsonlogic.com/</a><br>
+      <a href="https://github.com/mljs?q=regress&type=all&language=&sort=">https://github.com/mljs?q=regress&type=all&language=&sort=</a><br>
     </td>
   </tr>
 </table>
